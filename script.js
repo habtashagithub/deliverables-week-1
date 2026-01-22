@@ -3,7 +3,11 @@ let products = [
   { name: "Laptop", price: 800, inStock: true },
   { name: "Headphones", price: 120, inStock: false },
   { name: "Keyboard", price: 60, inStock: true },
-  { name: "Mouse", price: 40, inStock: true }
+  { name: "Mouse", price: 40, inStock: true },
+  { name: "Tablet", price: 350, inStock: false },
+  { name: "Desktop", price: 250, inStock: false }
+
+
 ];
 
 const output = document.getElementById("output");
